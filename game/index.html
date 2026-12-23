@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Driftline GP — a tiny kart racer</title>
+<meta name="description" content="Driftline GP: eight karts, three circuits, drift boosts, seeker shells and one rude shortcut per track. A self-contained HTML5 kart racer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8E%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Driftline GP kart racing game"></canvas>
+
+  <!-- Touch controls: shown on coarse pointers while racing. -->
+  <div id="touch" aria-hidden="true">
+    <div class="cluster left">
+      <button id="t-left" type="button" aria-label="Steer left">◀</button>
+      <button id="t-right" type="button" aria-label="Steer right">▶</button>
+    </div>
+    <div class="cluster right">
+      <button id="t-item" type="button" aria-label="Use item">🎁</button>
+      <button id="t-drift" type="button" aria-label="Drift">DRIFT</button>
+      <button id="t-brake" type="button" aria-label="Brake">▼</button>
+      <button id="t-gas" type="button" aria-label="Accelerate">▲</button>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="noscript">Driftline GP needs JavaScript — it is a canvas game with no server side at all.</p>
+  </noscript>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
